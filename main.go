@@ -100,6 +100,7 @@ var boardNames = map[string]string{
 	"altra":    "Ampere Altra",
 	"licheerv": "LicheeRV Nano",
 	"apple":    "Mac mini M4",
+	"apple-m6": "Mac mini M6",
 	"uefi":     "UEFI · USB stick",
 }
 
@@ -111,7 +112,7 @@ var boardAlias = map[string]string{
 	"m4":          "apple",
 }
 
-var boardOrder = []string{"rpi5", "rpi4", "radxa", "o6n", "altra", "licheerv", "apple", "uefi"}
+var boardOrder = []string{"rpi5", "rpi4", "radxa", "o6n", "altra", "licheerv", "apple", "apple-m6", "uefi"}
 
 type ui struct {
 	win fyne.Window

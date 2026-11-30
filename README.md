@@ -67,6 +67,7 @@ even where v3 renamed it (`radxa-zero3` is `radxa` now, `m4` is `apple`).
 | Radxa Orion O6N (USB stick) | yes | yes, with codec and optical drives |
 | Ampere Altra (USB stick) | yes | yes |
 | Mac mini M4 (installer stick) | yes | — |
+| Mac mini M6 (installer stick) | yes | — |
 | LicheeRV Nano | yes | — |
 
 The Mac mini stick is not a boot medium: it carries the image, an installer

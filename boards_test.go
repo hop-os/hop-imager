@@ -44,7 +44,7 @@ func checkBoards(t *testing.T, names []string, want []wantBoard) []boardRow {
 func TestParseBoardsV3(t *testing.T) {
 	got := checkBoards(t, []string{
 		"hopos-altra-headfull.img.gz", "hopos-altra-headless.img.gz",
-		"hopos-apple-headless.img.gz",
+		"hopos-apple-headless.img.gz", "hopos-apple-m6-headless.img.gz",
 		"hopos-licheerv-headless.img.gz",
 		"hopos-o6n-headfull.img.gz", "hopos-o6n-headless.img.gz",
 		"hopos-radxa-headfull.img.gz", "hopos-radxa-headless.img.gz",
@@ -58,6 +58,7 @@ func TestParseBoardsV3(t *testing.T) {
 		{"altra", "Ampere Altra", []string{"headfull", "headless"}},
 		{"licheerv", "LicheeRV Nano", []string{"headless"}},
 		{"apple", "Mac mini M4", []string{"headless"}},
+		{"apple-m6", "Mac mini M6", []string{"headless"}},
 	})
 	if fl := releaseFlavors(got); !slices.Equal(fl, []string{"headfull", "headless"}) {
 		t.Errorf("v3 flavours = %v", fl)
